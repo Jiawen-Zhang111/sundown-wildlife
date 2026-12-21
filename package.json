@@ -1,0 +1,21 @@
+{
+ "name": "sundown-wildlife",
+ "version": "1.0.0",
+ "description": "Sundown, an original illustrated wildlife arena with seeded local matches",
+ "private": true,
+ "type": "module",
+ "scripts": {
+  "build": "tsc --noEmit && vite build && node pack.mjs",
+  "dev": "vite --host 127.0.0.1",
+  "test": "node --experimental-strip-types --test tests/*.test.mjs"
+ },
+ "dependencies": {
+  "@fontsource/barlow-condensed": "5.2.6",
+  "@fontsource/manrope": "5.2.6",
+  "phaser": "3.90.0"
+ },
+ "devDependencies": {
+  "typescript": "5.9.3",
+  "vite": "7.3.8"
+ }
+}
